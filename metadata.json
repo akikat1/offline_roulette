@@ -1,0 +1,6 @@
+{
+  "name": "Живая Рулетка — Реальность",
+  "description": "Сервис спонтанных встреч без переписок: живая рулетка, радар призраков 100м, миссии-айсбрейкеры и сборы пати.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
