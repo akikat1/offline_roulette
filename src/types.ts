@@ -47,6 +47,10 @@ export interface GhostUser {
   avatarUrl: string;
   markerItem: string;
   nearVenue: string;
+  isRealPeer?: boolean;
+  latitude?: number;
+  longitude?: number;
+  lastSeen?: number;
 }
 
 export interface ActiveMeetup {
